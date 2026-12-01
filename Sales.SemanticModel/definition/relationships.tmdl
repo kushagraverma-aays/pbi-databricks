@@ -1,0 +1,80 @@
+relationship 0c3d466f-0fa3-45f9-9857-410b6783b9b4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.CreatedDate
+	toColumn: LocalDateTable_a71477aa-a3b6-43c0-bdf3-0a63d2c468c4.Date
+
+relationship d2e8d250-39e7-46dd-aeae-3de9e05ddd17
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.LastModifiedDate
+	toColumn: LocalDateTable_62286e1e-4500-447b-a7ad-1261f70e330e.Date
+
+relationship 30ecc547-8d65-45f4-b784-41e841a34391
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.SystemModstamp
+	toColumn: LocalDateTable_36d35813-bd66-4b4b-92cc-c763382f27b9.Date
+
+relationship a3e4c961-bdff-4981-bd4f-b9d9cde14201
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.LastActivityDate
+	toColumn: LocalDateTable_a694aa52-75b6-4c31-a3e6-eabbc7823ca8.Date
+
+relationship a8a4aa4f-c50a-4ea9-905d-930c495c3790
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.LastViewedDate
+	toColumn: LocalDateTable_8d3f7721-b108-4b28-80eb-53b752387c32.Date
+
+relationship e0f73141-4c55-454a-8c11-0df4a8cc674f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.LastReferencedDate
+	toColumn: LocalDateTable_196f15b2-e082-44d2-a8d6-27cd6a28b6f0.Date
+
+relationship cf7ff1e0-7c18-489f-a4e3-daa3bf900aaa
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.__START_AT
+	toColumn: LocalDateTable_128a2e5e-4aad-4e7d-a191-f70f76677951.Date
+
+relationship 1216438f-be6e-431f-8499-0839c1700423
+	joinOnDateBehavior: datePartOnly
+	fromColumn: account.__END_AT
+	toColumn: LocalDateTable_8e7369f6-999b-4c00-afb0-ce6472957a75.Date
+
+relationship ffd2df20-711d-46f0-be4b-5a49ae9678b2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.CloseDate
+	toColumn: LocalDateTable_dfe923a8-54ee-4d2c-984c-8fe5e1b3fef5.Date
+
+relationship 19288945-0b15-4a47-81e8-da7c8417bd69
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.CreatedDate
+	toColumn: LocalDateTable_2871f1d4-3b5a-4ddb-940a-a71e864fbb09.Date
+
+relationship 305ae044-86fd-4f25-9927-6cfd6d10a4de
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.LastModifiedDate
+	toColumn: LocalDateTable_452049b4-9e9e-45bf-b61d-a18dc2da889f.Date
+
+relationship cba32435-9d93-409c-a08b-e362f4e1dce6
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.SystemModstamp
+	toColumn: LocalDateTable_f31abba0-a656-431b-b41f-b97193a25d97.Date
+
+relationship 819ae945-59b9-4e1f-a8c0-0d140ce0c572
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.LastActivityDate
+	toColumn: LocalDateTable_b9a26c86-a408-4657-9e15-614f009e7a8f.Date
+
+relationship fd81b52e-cadb-4d1f-a812-466e07641dd8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.LastStageChangeDate
+	toColumn: LocalDateTable_4031483c-eb49-4f9a-8108-57bd062a2049.Date
+
+relationship 12f8ff54-4dd7-4590-85bb-fe07d188f978
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.LastViewedDate
+	toColumn: LocalDateTable_9930c8a3-b422-4434-b99a-c20c987c86d4.Date
+
+relationship 39635436-0cd3-4d72-a704-cb22d27cc5f4
+	joinOnDateBehavior: datePartOnly
+	fromColumn: opportunity.LastReferencedDate
+	toColumn: LocalDateTable_c54f061a-1266-42e7-b3a1-e23fd4f44c49.Date
+

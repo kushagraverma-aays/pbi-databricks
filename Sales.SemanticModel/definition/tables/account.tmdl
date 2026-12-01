@@ -1,0 +1,488 @@
+table account
+	lineageTag: 9ae00b1c-3812-42ff-a47e-a5618fd9fb55
+
+	column Id
+		dataType: string
+		lineageTag: c2dd1651-3b2e-46c6-99bf-3fc2b6d855a7
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsDeleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 9649ccf9-769e-4527-8cad-a0fbede23ed9
+		summarizeBy: none
+		sourceColumn: IsDeleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column MasterRecordId
+		dataType: string
+		lineageTag: a9391d16-5121-40a2-9adc-37110366d575
+		summarizeBy: none
+		sourceColumn: MasterRecordId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 8ccdf30c-55a9-43c5-8dab-ae043c274c67
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Type
+		dataType: string
+		lineageTag: b4813d68-b486-4ca6-aa5e-896bb9d81157
+		summarizeBy: none
+		sourceColumn: Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column ParentId
+		dataType: string
+		lineageTag: 929e20bc-57ac-4191-b8f3-562cd5a82312
+		summarizeBy: none
+		sourceColumn: ParentId
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingStreet
+		dataType: string
+		lineageTag: 6fc1c8e0-c793-435e-bd26-20e5e25d4d02
+		summarizeBy: none
+		sourceColumn: BillingStreet
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingCity
+		dataType: string
+		lineageTag: f478b6bc-abd2-4b01-b55e-07c817337f86
+		summarizeBy: none
+		sourceColumn: BillingCity
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingState
+		dataType: string
+		lineageTag: 1d157d45-e4e5-49af-a16a-1b823ebfa8de
+		summarizeBy: none
+		sourceColumn: BillingState
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingPostalCode
+		dataType: string
+		lineageTag: 750ae1ac-3955-4512-bbe9-9ec9d492573e
+		summarizeBy: none
+		sourceColumn: BillingPostalCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingCountry
+		dataType: string
+		lineageTag: bb783839-3b89-4e70-9925-d1b2150099b7
+		summarizeBy: none
+		sourceColumn: BillingCountry
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingStateCode
+		dataType: string
+		lineageTag: 64cd38b3-c085-4cec-9816-1da681203bbe
+		summarizeBy: none
+		sourceColumn: BillingStateCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingCountryCode
+		dataType: string
+		lineageTag: 839a0434-354a-4f18-9f58-e4d3276fecb1
+		summarizeBy: none
+		sourceColumn: BillingCountryCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column BillingLatitude
+		dataType: double
+		lineageTag: bc82c0f8-7e01-46aa-9748-8df662c621ee
+		summarizeBy: sum
+		sourceColumn: BillingLatitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BillingLongitude
+		dataType: double
+		lineageTag: 1afed396-3a3e-4f47-adf1-659d59b36cab
+		summarizeBy: sum
+		sourceColumn: BillingLongitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column BillingGeocodeAccuracy
+		dataType: string
+		lineageTag: 925bae0e-1af5-4144-b963-5ae82fc0af0f
+		summarizeBy: none
+		sourceColumn: BillingGeocodeAccuracy
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingStreet
+		dataType: string
+		lineageTag: 58070be7-fa2c-47cd-9d47-65c510ee2e15
+		summarizeBy: none
+		sourceColumn: ShippingStreet
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingCity
+		dataType: string
+		lineageTag: aa945854-39e0-42a5-be1f-1e2f3ca29599
+		summarizeBy: none
+		sourceColumn: ShippingCity
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingState
+		dataType: string
+		lineageTag: ca1fcc2c-8f5a-4c22-b79f-37e1e59ed838
+		summarizeBy: none
+		sourceColumn: ShippingState
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingPostalCode
+		dataType: string
+		lineageTag: 175f0b08-b251-4f3b-baba-e1b641b09207
+		summarizeBy: none
+		sourceColumn: ShippingPostalCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingCountry
+		dataType: string
+		lineageTag: e929c150-ebe6-4591-84ea-5ad30a6bab00
+		summarizeBy: none
+		sourceColumn: ShippingCountry
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingStateCode
+		dataType: string
+		lineageTag: a16b49de-75ee-447d-aa73-78639e89bd40
+		summarizeBy: none
+		sourceColumn: ShippingStateCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingCountryCode
+		dataType: string
+		lineageTag: ba0266d7-267a-4b34-bf61-ea715d588608
+		summarizeBy: none
+		sourceColumn: ShippingCountryCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column ShippingLatitude
+		dataType: double
+		lineageTag: afcd5d64-bff6-470a-bdec-f9451cb134a0
+		summarizeBy: sum
+		sourceColumn: ShippingLatitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ShippingLongitude
+		dataType: double
+		lineageTag: fb723cee-10ea-43c1-bcb9-75660ef54273
+		summarizeBy: sum
+		sourceColumn: ShippingLongitude
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column ShippingGeocodeAccuracy
+		dataType: string
+		lineageTag: 4ba0bd85-fb41-4f70-8d45-00f3dcb41b7a
+		summarizeBy: none
+		sourceColumn: ShippingGeocodeAccuracy
+
+		annotation SummarizationSetBy = Automatic
+
+	column Phone
+		dataType: string
+		lineageTag: b0854156-7942-4baf-b1b1-06f9b99e6ae7
+		summarizeBy: none
+		sourceColumn: Phone
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fax
+		dataType: string
+		lineageTag: e4a777b6-b184-4407-ae2c-f6e1c1b40189
+		summarizeBy: none
+		sourceColumn: Fax
+
+		annotation SummarizationSetBy = Automatic
+
+	column Website
+		dataType: string
+		lineageTag: d569d68c-baf4-4df2-bdbc-fb27f8a8e778
+		summarizeBy: none
+		sourceColumn: Website
+
+		annotation SummarizationSetBy = Automatic
+
+	column PhotoUrl
+		dataType: string
+		lineageTag: f4b40b07-3136-49e8-b010-24c260e53fa0
+		summarizeBy: none
+		sourceColumn: PhotoUrl
+
+		annotation SummarizationSetBy = Automatic
+
+	column Industry
+		dataType: string
+		lineageTag: f567644e-ef41-4153-b3dc-4c384c47b646
+		summarizeBy: none
+		sourceColumn: Industry
+
+		annotation SummarizationSetBy = Automatic
+
+	column AnnualRevenue
+		dataType: double
+		lineageTag: 8720211c-1a76-44c5-9b76-a5a6b725939e
+		summarizeBy: sum
+		sourceColumn: AnnualRevenue
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column NumberOfEmployees
+		dataType: int64
+		formatString: 0
+		lineageTag: 81919185-2d2d-4943-a716-2af4b388954b
+		summarizeBy: sum
+		sourceColumn: NumberOfEmployees
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 7e1b99f9-8ebc-4b8b-8848-98b19c598e89
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column OwnerId
+		dataType: string
+		lineageTag: 6d91db39-edfb-47da-ad92-f13c12a97694
+		summarizeBy: none
+		sourceColumn: OwnerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 6ae28322-f3eb-46a2-996d-cd4a16b37259
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 0c3d466f-0fa3-45f9-9857-410b6783b9b4
+			defaultHierarchy: LocalDateTable_a71477aa-a3b6-43c0-bdf3-0a63d2c468c4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedById
+		dataType: string
+		lineageTag: 6f558954-1865-4565-a65c-1ed03365e2fb
+		summarizeBy: none
+		sourceColumn: CreatedById
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: e468f430-8dee-44e3-9d17-943a099acb0a
+		summarizeBy: none
+		sourceColumn: LastModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: d2e8d250-39e7-46dd-aeae-3de9e05ddd17
+			defaultHierarchy: LocalDateTable_62286e1e-4500-447b-a7ad-1261f70e330e.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastModifiedById
+		dataType: string
+		lineageTag: 0f18bb61-d327-4f9f-950b-acfec553d350
+		summarizeBy: none
+		sourceColumn: LastModifiedById
+
+		annotation SummarizationSetBy = Automatic
+
+	column SystemModstamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 90907925-a0cc-4c31-8b02-09c4f7663e95
+		summarizeBy: none
+		sourceColumn: SystemModstamp
+
+		variation Variation
+			isDefault
+			relationship: 30ecc547-8d65-45f4-b784-41e841a34391
+			defaultHierarchy: LocalDateTable_36d35813-bd66-4b4b-92cc-c763382f27b9.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastActivityDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7acd28f5-5daa-4360-919b-38ff0b82f680
+		summarizeBy: none
+		sourceColumn: LastActivityDate
+
+		variation Variation
+			isDefault
+			relationship: a3e4c961-bdff-4981-bd4f-b9d9cde14201
+			defaultHierarchy: LocalDateTable_a694aa52-75b6-4c31-a3e6-eabbc7823ca8.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column LastViewedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 86c4e4a1-25c3-43ce-b7d6-a40596b04c13
+		summarizeBy: none
+		sourceColumn: LastViewedDate
+
+		variation Variation
+			isDefault
+			relationship: a8a4aa4f-c50a-4ea9-905d-930c495c3790
+			defaultHierarchy: LocalDateTable_8d3f7721-b108-4b28-80eb-53b752387c32.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastReferencedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cdd2efcb-50c2-4b23-ac7f-d999898adb19
+		summarizeBy: none
+		sourceColumn: LastReferencedDate
+
+		variation Variation
+			isDefault
+			relationship: e0f73141-4c55-454a-8c11-0df4a8cc674f
+			defaultHierarchy: LocalDateTable_196f15b2-e082-44d2-a8d6-27cd6a28b6f0.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsCustomerPortal
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c2e01c3b-4ac5-4724-81ab-34c63b7fe9d7
+		summarizeBy: none
+		sourceColumn: IsCustomerPortal
+
+		annotation SummarizationSetBy = Automatic
+
+	column Jigsaw
+		dataType: string
+		lineageTag: b9c91db0-96df-4c21-a206-77d294c10696
+		summarizeBy: none
+		sourceColumn: Jigsaw
+
+		annotation SummarizationSetBy = Automatic
+
+	column JigsawCompanyId
+		dataType: string
+		lineageTag: 25fc2c97-6f91-45ec-afa4-a79acb8e0848
+		summarizeBy: none
+		sourceColumn: JigsawCompanyId
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountSource
+		dataType: string
+		lineageTag: 3da94dcf-0153-49db-a9ff-033f47665867
+		summarizeBy: none
+		sourceColumn: AccountSource
+
+		annotation SummarizationSetBy = Automatic
+
+	column SicDesc
+		dataType: string
+		lineageTag: 0f9ba04d-d6f6-4bab-b28c-af9c03d2df99
+		summarizeBy: none
+		sourceColumn: SicDesc
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsBuyer
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: a3395f32-82f5-4f07-ae44-75645b0a22c9
+		summarizeBy: none
+		sourceColumn: IsBuyer
+
+		annotation SummarizationSetBy = Automatic
+
+	column __START_AT
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: acf677df-5f59-42b1-b16e-24fa547041a1
+		summarizeBy: none
+		sourceColumn: __START_AT
+
+		variation Variation
+			isDefault
+			relationship: cf7ff1e0-7c18-489f-a4e3-daa3bf900aaa
+			defaultHierarchy: LocalDateTable_128a2e5e-4aad-4e7d-a191-f70f76677951.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column __END_AT
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 63e32174-ea23-4f1b-9db2-0d58e7a56d77
+		summarizeBy: none
+		sourceColumn: __END_AT
+
+		variation Variation
+			isDefault
+			relationship: 1216438f-be6e-431f-8499-0839c1700423
+			defaultHierarchy: LocalDateTable_8e7369f6-999b-4c00-afb0-ce6472957a75.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition account = m
+		mode: import
+		source =
+				let
+				    Source = Databricks.Catalogs("dbc-6a0a08fa-9e4e.cloud.databricks.com", "/sql/1.0/warehouses/67a1080434d274f0", [Catalog=null, Database=null, QueryTags=null, EnableAutomaticProxyDiscovery=null, Implementation="2.0", Protocol=null]),
+				    retail_q_Database = Source{[Name="retail_q",Kind="Database"]}[Data],
+				    salesforce_bronze_Schema = retail_q_Database{[Name="salesforce_bronze",Kind="Schema"]}[Data],
+				    account_View = salesforce_bronze_Schema{[Name="account",Kind="View"]}[Data]
+				in
+				    account_View
+
+	annotation PBI_ResultType = Table
+

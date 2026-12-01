@@ -1,0 +1,377 @@
+table opportunity
+	lineageTag: ab7897fb-d3a1-42bc-b7ff-cfc524454239
+
+	column Id
+		dataType: string
+		lineageTag: 69460202-dfb4-4f61-96d3-f5b3fee84295
+		summarizeBy: none
+		sourceColumn: Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsDeleted
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: af220d98-eb9a-4196-a3a7-51194e37a221
+		summarizeBy: none
+		sourceColumn: IsDeleted
+
+		annotation SummarizationSetBy = Automatic
+
+	column AccountId
+		dataType: string
+		lineageTag: 78cf09cc-e9a5-4a30-88fb-bc4163a0ee6a
+		summarizeBy: none
+		sourceColumn: AccountId
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 01a10e0b-bbcd-434b-9b19-8260e496f64c
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Description
+		dataType: string
+		lineageTag: 2a43d9da-9bc1-44b1-b8f0-ce0c37ce92e4
+		summarizeBy: none
+		sourceColumn: Description
+
+		annotation SummarizationSetBy = Automatic
+
+	column StageName
+		dataType: string
+		lineageTag: 813749fc-1098-4a80-9425-df3723bc74c6
+		summarizeBy: none
+		sourceColumn: StageName
+
+		annotation SummarizationSetBy = Automatic
+
+	column Amount
+		dataType: double
+		lineageTag: 7b6af98a-d840-4b06-ba90-2a2dc793e940
+		summarizeBy: sum
+		sourceColumn: Amount
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Probability
+		dataType: double
+		lineageTag: 95ff272d-eb03-4c0f-9711-e70654fc069c
+		summarizeBy: sum
+		sourceColumn: Probability
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column CloseDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 3fb3e70f-31e4-4564-bb51-ca50e765c330
+		summarizeBy: none
+		sourceColumn: CloseDate
+
+		variation Variation
+			isDefault
+			relationship: ffd2df20-711d-46f0-be4b-5a49ae9678b2
+			defaultHierarchy: LocalDateTable_dfe923a8-54ee-4d2c-984c-8fe5e1b3fef5.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Type
+		dataType: string
+		lineageTag: 589954fb-27e9-46a8-b02a-5b2819bf1f0c
+		summarizeBy: none
+		sourceColumn: Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column NextStep
+		dataType: string
+		lineageTag: 904ae639-6821-4ab2-bbc5-ad87ee35d576
+		summarizeBy: none
+		sourceColumn: NextStep
+
+		annotation SummarizationSetBy = Automatic
+
+	column LeadSource
+		dataType: string
+		lineageTag: 3646e604-6284-473c-9747-d2b02b2f6825
+		summarizeBy: none
+		sourceColumn: LeadSource
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsClosed
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 29afb940-702f-4c49-b643-bc49921bf7f1
+		summarizeBy: none
+		sourceColumn: IsClosed
+
+		annotation SummarizationSetBy = Automatic
+
+	column IsWon
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: f0875592-7e85-4600-947b-e611824a27ab
+		summarizeBy: none
+		sourceColumn: IsWon
+
+		annotation SummarizationSetBy = Automatic
+
+	column ForecastCategory
+		dataType: string
+		lineageTag: 0880aa5f-39b9-4a32-8ede-f5f4cf2ed6b8
+		summarizeBy: none
+		sourceColumn: ForecastCategory
+
+		annotation SummarizationSetBy = Automatic
+
+	column ForecastCategoryName
+		dataType: string
+		lineageTag: 61a295f3-e15b-4ab0-8492-9558e9fcc51a
+		summarizeBy: none
+		sourceColumn: ForecastCategoryName
+
+		annotation SummarizationSetBy = Automatic
+
+	column HasOpportunityLineItem
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5f312b77-e2d8-49d0-b128-093746678d4f
+		summarizeBy: none
+		sourceColumn: HasOpportunityLineItem
+
+		annotation SummarizationSetBy = Automatic
+
+	column Pricebook2Id
+		dataType: string
+		lineageTag: af10883b-8256-4482-9216-09d92f19e4cb
+		summarizeBy: none
+		sourceColumn: Pricebook2Id
+
+		annotation SummarizationSetBy = Automatic
+
+	column OwnerId
+		dataType: string
+		lineageTag: 3fd01c6f-4128-4a47-97c4-2d85b53bfbee
+		summarizeBy: none
+		sourceColumn: OwnerId
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 85af4ef2-abaf-465e-a5d8-d8a9899c13f2
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		variation Variation
+			isDefault
+			relationship: 19288945-0b15-4a47-81e8-da7c8417bd69
+			defaultHierarchy: LocalDateTable_2871f1d4-3b5a-4ddb-940a-a71e864fbb09.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column CreatedById
+		dataType: string
+		lineageTag: f48221b8-5e9c-40c6-ae9e-c51920e291ba
+		summarizeBy: none
+		sourceColumn: CreatedById
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastModifiedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 2ad58929-3099-4cc1-b363-fffaaf62526b
+		summarizeBy: none
+		sourceColumn: LastModifiedDate
+
+		variation Variation
+			isDefault
+			relationship: 305ae044-86fd-4f25-9927-6cfd6d10a4de
+			defaultHierarchy: LocalDateTable_452049b4-9e9e-45bf-b61d-a18dc2da889f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastModifiedById
+		dataType: string
+		lineageTag: e675467a-39cf-4e06-a341-0d93748175e3
+		summarizeBy: none
+		sourceColumn: LastModifiedById
+
+		annotation SummarizationSetBy = Automatic
+
+	column SystemModstamp
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 90c6cbb4-9d8f-4df0-a45c-46be2506b6b2
+		summarizeBy: none
+		sourceColumn: SystemModstamp
+
+		variation Variation
+			isDefault
+			relationship: cba32435-9d93-409c-a08b-e362f4e1dce6
+			defaultHierarchy: LocalDateTable_f31abba0-a656-431b-b41f-b97193a25d97.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastActivityDate
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: ec941bef-8b24-4f77-ac5a-9d5084cf0089
+		summarizeBy: none
+		sourceColumn: LastActivityDate
+
+		variation Variation
+			isDefault
+			relationship: 819ae945-59b9-4e1f-a8c0-0d140ce0c572
+			defaultHierarchy: LocalDateTable_b9a26c86-a408-4657-9e15-614f009e7a8f.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column PushCount
+		dataType: int64
+		formatString: 0
+		lineageTag: 75b9b98b-500f-4e4b-b216-8de59488a709
+		summarizeBy: sum
+		sourceColumn: PushCount
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastStageChangeDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 010e193e-9642-484e-b46b-02819350de74
+		summarizeBy: none
+		sourceColumn: LastStageChangeDate
+
+		variation Variation
+			isDefault
+			relationship: fd81b52e-cadb-4d1f-a812-466e07641dd8
+			defaultHierarchy: LocalDateTable_4031483c-eb49-4f9a-8108-57bd062a2049.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column FiscalQuarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 895658fa-f321-4399-a003-f5daff277f5f
+		summarizeBy: sum
+		sourceColumn: FiscalQuarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column FiscalYear
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f64aaec-e9ca-42fa-a29c-e3a71184cc9f
+		summarizeBy: sum
+		sourceColumn: FiscalYear
+
+		annotation SummarizationSetBy = Automatic
+
+	column Fiscal
+		dataType: string
+		lineageTag: c5a1a26a-0249-485e-a33d-4cbb75123b31
+		summarizeBy: none
+		sourceColumn: Fiscal
+
+		annotation SummarizationSetBy = Automatic
+
+	column ContactId
+		dataType: string
+		lineageTag: 2147feff-295a-4b95-95fc-178326420927
+		summarizeBy: none
+		sourceColumn: ContactId
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastViewedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 7da865a6-e72f-407f-b1e0-c4575c2303d9
+		summarizeBy: none
+		sourceColumn: LastViewedDate
+
+		variation Variation
+			isDefault
+			relationship: 12f8ff54-4dd7-4590-85bb-fe07d188f978
+			defaultHierarchy: LocalDateTable_9930c8a3-b422-4434-b99a-c20c987c86d4.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastReferencedDate
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cca85642-9649-473e-a84d-75459f98e483
+		summarizeBy: none
+		sourceColumn: LastReferencedDate
+
+		variation Variation
+			isDefault
+			relationship: 39635436-0cd3-4d72-a704-cb22d27cc5f4
+			defaultHierarchy: LocalDateTable_c54f061a-1266-42e7-b3a1-e23fd4f44c49.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+	column HasOpenActivity
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c2f48e88-f913-484d-945c-af53baf3f7ee
+		summarizeBy: none
+		sourceColumn: HasOpenActivity
+
+		annotation SummarizationSetBy = Automatic
+
+	column HasOverdueTask
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 0b154839-0cf3-487f-b67f-776e5ae55e98
+		summarizeBy: none
+		sourceColumn: HasOverdueTask
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastAmountChangedHistoryId
+		dataType: string
+		lineageTag: 6f2d3e7b-0513-4c17-b1e1-e39982b73aa6
+		summarizeBy: none
+		sourceColumn: LastAmountChangedHistoryId
+
+		annotation SummarizationSetBy = Automatic
+
+	column LastCloseDateChangedHistoryId
+		dataType: string
+		lineageTag: fbd30804-ba0b-4fc8-95bc-fdf573b8209d
+		summarizeBy: none
+		sourceColumn: LastCloseDateChangedHistoryId
+
+		annotation SummarizationSetBy = Automatic
+
+	partition opportunity = m
+		mode: import
+		source =
+				let
+				    Source = Databricks.Catalogs("dbc-6a0a08fa-9e4e.cloud.databricks.com", "/sql/1.0/warehouses/67a1080434d274f0", [Catalog=null, Database=null, QueryTags=null, EnableAutomaticProxyDiscovery=null, Implementation="2.0", Protocol=null]),
+				    retail_q_Database = Source{[Name="retail_q",Kind="Database"]}[Data],
+				    salesforce_bronze_Schema = retail_q_Database{[Name="salesforce_bronze",Kind="Schema"]}[Data],
+				    opportunity_View = salesforce_bronze_Schema{[Name="opportunity",Kind="View"]}[Data]
+				in
+				    opportunity_View
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,37 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["account","opportunity"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table account
+ref table DateTableTemplate_a9c52986-4e5a-4230-ad6f-65645d7d9e1e
+ref table LocalDateTable_a71477aa-a3b6-43c0-bdf3-0a63d2c468c4
+ref table LocalDateTable_62286e1e-4500-447b-a7ad-1261f70e330e
+ref table LocalDateTable_36d35813-bd66-4b4b-92cc-c763382f27b9
+ref table LocalDateTable_a694aa52-75b6-4c31-a3e6-eabbc7823ca8
+ref table LocalDateTable_8d3f7721-b108-4b28-80eb-53b752387c32
+ref table LocalDateTable_196f15b2-e082-44d2-a8d6-27cd6a28b6f0
+ref table LocalDateTable_128a2e5e-4aad-4e7d-a191-f70f76677951
+ref table LocalDateTable_8e7369f6-999b-4c00-afb0-ce6472957a75
+ref table opportunity
+ref table LocalDateTable_dfe923a8-54ee-4d2c-984c-8fe5e1b3fef5
+ref table LocalDateTable_2871f1d4-3b5a-4ddb-940a-a71e864fbb09
+ref table LocalDateTable_452049b4-9e9e-45bf-b61d-a18dc2da889f
+ref table LocalDateTable_f31abba0-a656-431b-b41f-b97193a25d97
+ref table LocalDateTable_b9a26c86-a408-4657-9e15-614f009e7a8f
+ref table LocalDateTable_4031483c-eb49-4f9a-8108-57bd062a2049
+ref table LocalDateTable_9930c8a3-b422-4434-b99a-c20c987c86d4
+ref table LocalDateTable_c54f061a-1266-42e7-b3a1-e23fd4f44c49
+
+ref cultureInfo en-US
+
